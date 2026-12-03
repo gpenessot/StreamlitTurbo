@@ -17,3 +17,6 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+
+# PDF généré par docs/manuel/build_pdf.py
+docs/manuel/*.pdf
