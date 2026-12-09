@@ -1,24 +1,29 @@
-<div align="center">
+<p align="center">
+  <a href="https://www.mes-formations-data.fr/hard-mode?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo">
+    <img src="assets/hero.svg" alt="StreamlitTurbo par @gpenessot : arrête de recommencer tes projets Streamlit de zéro." width="100%" />
+  </a>
+</p>
 
-# StreamlitTurbo
+<p align="center">
+  <a href="#demarrage"><img src="assets/cta-demarrer.svg" alt="Générer mon projet" height="30" /></a>
+  <a href="https://www.mes-formations-data.fr/hard-mode?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo"><img src="assets/cta-hard-mode.svg" alt="Hard Mode 1:1" height="30" /></a>
+  <a href="https://www.mes-formations-data.fr/pack-integral?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo"><img src="assets/cta-pack-integral.svg" alt="Pack Intégral · 347 €" height="30" /></a>
+  <a href="https://pim.ms/t8Oupvs"><img src="assets/cta-datagyver.svg" alt="DataGyver · 1 500+" height="30" /></a>
+  <a href="https://linkedin.com/in/gael-penessot"><img src="assets/cta-linkedin.svg" alt="LinkedIn · 30k+" height="30" /></a>
+</p>
 
-### Arrête de recommencer tes projets Streamlit de zéro.
+<p align="center">
+  <a href="https://streamlit.io"><img src="https://img.shields.io/badge/Streamlit-1.50+-FF4B4B?style=flat&labelColor=141417&logo=streamlit&logoColor=FF4B4B" alt="Streamlit 1.50+" /></a>
+  <a href="https://python.org"><img src="https://img.shields.io/badge/Python-3.11+-FFD43B?style=flat&labelColor=141417&logo=python&logoColor=FFD43B" alt="Python 3.11+" /></a>
+  <a href="https://github.com/astral-sh/uv"><img src="https://img.shields.io/badge/uv-powered-DE5FE9?style=flat&labelColor=141417&logo=uv&logoColor=DE5FE9" alt="uv" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-10B981?style=flat&labelColor=141417" alt="Licence MIT" /></a>
+</p>
 
-**Un template professionnel, généré en 30 secondes.**
-Architecture propre, thème soigné, outillage moderne : déjà là.
+<p align="center">
+  <img src="docs/demo.gif" alt="Génération d'un projet StreamlitTurbo en une commande" width="100%" />
+</p>
 
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.50+-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io)
-[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://python.org)
-[![uv](https://img.shields.io/badge/uv-powered-DE5FE9)](https://github.com/astral-sh/uv)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-
-![Génération d'un projet StreamlitTurbo en une commande](docs/demo.gif)
-
-</div>
-
----
-
-## Tu te reconnais ?
+<p align="center"><img src="assets/heading-probleme.svg" alt="Tu te reconnais ?" width="100%" /></p>
 
 Tu as une idée d'app. Tu ouvres un terminal. Et là :
 
@@ -36,9 +41,7 @@ Tu as une idée d'app. Tu ouvres un terminal. Et là :
 **Le coût réel : environ 4 heures perdues avant d'écrire ta première ligne
 utile.** À chaque projet.
 
----
-
-## Ce que tu obtiens instantanément
+<p align="center"><img src="assets/heading-contenu.svg" alt="Ce que tu obtiens instantanément." width="100%" /></p>
 
 Une seule commande, et tu démarres à l'étape 12 au lieu de l'étape 1.
 
@@ -80,9 +83,7 @@ livré pour les plateformes sans uv (`just requirements` le régénère).
 Basé sur **Copier** : `uvx copier update` récupère les améliorations du template dans
 tes projets déjà démarrés. **Pas un copier-coller mort.**
 
----
-
-## Aperçu
+<p align="center"><img src="assets/heading-apercu.svg" alt="Un aperçu." width="100%" /></p>
 
 **Dashboard** : filtres par date et catégorie, KPI, 5 graphiques Plotly, export CSV.
 Chaque graphique est un appel de fonction, pas 40 lignes de `update_layout()`.
@@ -97,9 +98,8 @@ Chaque graphique est un appel de fonction, pas 40 lignes de `update_layout()`.
 _Thème Spotify dark, polices Poppins + Lato, icônes Material, graphiques accordés à
 la palette du thème. Sortie de génération, sans une ligne de CSS._
 
----
-
-## Démarrage en 3 minutes
+<a id="demarrage"></a>
+<p align="center"><img src="assets/heading-demarrage.svg" alt="Démarrage en 3 minutes." width="100%" /></p>
 
 ### Prérequis
 
@@ -142,9 +142,7 @@ uv sync && uv run streamlit run main.py
 pip install -r requirements.txt && streamlit run main.py
 ```
 
----
-
-## Dans la boîte
+<p align="center"><img src="assets/heading-boite.svg" alt="Dans la boîte." width="100%" /></p>
 
 ```
 mon-app/
@@ -174,9 +172,13 @@ mon-app/
 | `just requirements` | Régénère `requirements.txt` (plateformes sans uv) |
 | `just help` | Affiche toutes les commandes |
 
----
+<p align="center">
+  <a href="https://www.mes-formations-data.fr/hard-mode?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo">
+    <img src="assets/callout-hard-mode.svg" alt="Hard Mode : l'anti-bootcamp data pour apprendre Git en équipe, les bonnes pratiques de software engineering et le dev agentique" width="100%" />
+  </a>
+</p>
 
-## Déploiement
+<p align="center"><img src="assets/heading-deploiement.svg" alt="Déployer sans surprise." width="100%" /></p>
 
 **Streamlit Community Cloud**, en deux commandes :
 
@@ -200,9 +202,7 @@ c'est lui qui est utilisé, et ton `just add` suffit à le tenir à jour.
 
 Fonctionne aussi sur Railway, Render, Heroku, AWS / GCP / Azure.
 
----
-
-## Et si tu veux aller plus loin
+<p align="center"><img src="assets/heading-plus-loin.svg" alt="Et si tu veux aller plus loin ?" width="100%" /></p>
 
 Ce template couvre le démarrage d'un projet. Il s'arrête volontairement là où
 commencent les vraies questions de production.
@@ -220,17 +220,16 @@ commencent les vraies questions de production.
 | Monitoring & analytics | — | Intégrés |
 | Performance & cache avancé | — | Patterns de scaling |
 
-<div align="center">
+**Streamlit Unleashed est inclus dans le Pack Intégral** : les 4 formations pour
+347 € au lieu de 692 €, en un paiement, accès à vie.
 
-### [Découvrir Streamlit Unleashed](https://www.mes-formations-data.fr/formation/streamlit-unleashed?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo)
+<p align="center">
+  <a href="https://www.mes-formations-data.fr/formation/streamlit-unleashed?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo"><img src="assets/offer-unleashed.svg" alt="Streamlit Unleashed · 297 € · 7 modules, 44 leçons, cache, auth, Docker, CI/CD" width="49%" /></a>
+  <a href="https://www.mes-formations-data.fr/pack-integral?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo"><img src="assets/offer-pack-integral.svg" alt="Pack Intégral · 347 € au lieu de 692 € · Streamlit Unleashed, Portfolio Impactant, SQL Mastery, ShipData" width="49%" /></a>
+</p>
 
-_La formation complète : de l'app qui marche à l'app qui tient en production._
-
-</div>
-
----
-
-## FAQ
+<a id="faq"></a>
+<p align="center"><img src="assets/heading-faq.svg" alt="Questions fréquentes." width="100%" /></p>
 
 <details>
 <summary><b>Pourquoi Copier et pas un simple <code>git clone</code> ?</b></summary><br>
@@ -292,33 +291,24 @@ sudo pacman -S just       # Arch
 [Toutes les options d'installation](https://github.com/casey/just#installation)
 </details>
 
----
+<p align="center">
+  <a href="https://www.mes-formations-data.fr/hard-mode?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo">
+    <img src="assets/hard-mode.svg" alt="Hard Mode : l'anti-bootcamp data, les mains dans le cambouis (Git en équipe, software engineering, dev agentique pour la data)" width="100%" />
+  </a>
+</p>
 
-## Ressources
-
-[Documentation Streamlit](https://docs.streamlit.io) ·
-[Galerie](https://streamlit.io/gallery) ·
-[Forum](https://discuss.streamlit.io) ·
-[uv](https://github.com/astral-sh/uv) ·
-[just](https://github.com/casey/just) ·
-[Copier](https://copier.readthedocs.io)
-
-## Contact
-
-[gael.penessot@data-decision.io](mailto:gael.penessot@data-decision.io) ·
-[LinkedIn](https://www.linkedin.com/in/gael-penessot/) ·
-[Issues](https://github.com/gpenessot/StreamlitTurbo/issues)
-
-## Licence
-
-[MIT](LICENSE), libre d'utilisation et de modification.
+<p align="center">
+  <a href="https://www.mes-formations-data.fr/hard-mode?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo"><img src="assets/footer-hard-mode.svg" alt="Hard Mode, anti-bootcamp 1:1" width="32%" /></a>
+  <a href="https://pim.ms/t8Oupvs"><img src="assets/footer-datagyver.svg" alt="DataGyver, newsletter gratuite" width="32%" /></a>
+  <a href="https://www.mes-formations-data.fr/pack-integral?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo"><img src="assets/footer-pack-integral.svg" alt="Pack Intégral, les 4 formations · 347 €" width="32%" /></a>
+</p>
 
 ---
 
-<div align="center">
+**Ressources** · [Documentation Streamlit](https://docs.streamlit.io) · [Galerie](https://streamlit.io/gallery) · [Forum](https://discuss.streamlit.io) · [uv](https://github.com/astral-sh/uv) · [just](https://github.com/casey/just) · [Copier](https://copier.readthedocs.io)
 
-**Créé par [Gaël Penessot](https://www.mes-formations-data.fr?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo)**
+**Contact** · [gael.penessot@data-decision.io](mailto:gael.penessot@data-decision.io) · [LinkedIn](https://linkedin.com/in/gael-penessot) · [Issues](https://github.com/gpenessot/StreamlitTurbo/issues)
 
-Ce template te fait gagner du temps ? Mets-lui une étoile.
+**Licence** · [MIT](LICENSE), libre d'utilisation et de modification.
 
-</div>
+*Créé par [Gaël Penessot](https://www.mes-formations-data.fr?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo) · Newsletter [DataGyver](https://pim.ms/t8Oupvs) · [Hard Mode 1:1](https://www.mes-formations-data.fr/hard-mode?utm_source=github&utm_medium=readme&utm_campaign=streamlitturbo) · Ce template te fait gagner du temps ? Mets-lui une étoile.*
